@@ -13,6 +13,8 @@ To make this feature possible, use of arrays, lists, file IO and Regular Express
 
 ![scoreboard_output_total_wk6](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/menu_scoreboard.JPG)
 
+Issues could be faced as there are no validations for the username and the player can enter a name with numbers that will increase their score the next time they play. The player could also use a very lengthy name that would effect the User Interface as the name would ruin the layout. These issues need to be fixed in the future.
+
 ## 2. Main Menu Option
 
 The list of options are created in the main program to show what options are available in the list. Then the method 'MainMenu' is called to display the output as shown in the screenshot in this section.
