@@ -1,11 +1,15 @@
 # List of Added Features in Task 6
 ## 1. Calculate total score  in Score Board every time different players play the game
 
+Scoreboard feature enables a player to view their total score whenever the play the game. This feature adds up all the score of the player with a certain name to their old total score every time they play the game. This allows for the scoreboard to display the total score for each player that has played the game.
+
+To make this feature possible, use of arrays, lists, file IO and Regular Expressions was needed. Two methods were created, the write file method uses the PlayerName and the userPoints to filter the text file and find the player name once the player name is found their score is added to the old score. The updated player or the new player is then added to a list from which it is passed back to the text file. The DisplayScoreBoard method reads all the content of the file and displays it on the screen when called. Regular Expressions are used to extract the name and the score of the player separately. The code for these two methods can be seen below:
+
 ![calc_method_scorboard_wk6](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/scoreboard2_calc_wk6.JPG)
 
 ![method_display_scoreboard_wk6](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/scoreboard3_display_wk6.JPG)
 
-**Output as shown in the screenshot:**
+**The Scoreboard in Game**
 
 ![scoreboard_output_total_wk6](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/menu_scoreboard.JPG)
 
