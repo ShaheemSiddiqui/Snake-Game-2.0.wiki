@@ -1,6 +1,8 @@
 # Week 7 Improved Coding and Extended or Extra Features
 ## 1. Main Menu (Start, during and end of the game), each options result and other features contain within the method(s)
 
+In the following codes shown in the figure below, the main menu method's options has extended from three to four options, each menu for Start game, In Game and End Game may have some different main menus and features. 
+
 ![wk7_mainmenu1](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_mainmenu1.jpeg)
 
 ![wk7_mainmenu2](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_mainmenu2.jpeg)
@@ -75,6 +77,10 @@
 
 ## 4. Other Improved codes
 
+The list for both obstacles and food was changed to for loop, to loop the same statement over and over until the condition is met. This is done due to one of the team's coding standards.
+
 ![wk7_obstacles_food_list](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_main2.jpeg)
+
+The message output was changed from hardcoded '150' to '{0}' as WinScore as the team leader, Shaheem Siddiqui feels that the message is too clustered when Player wins.
 
 ![wk7_winscore](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_main6.jpeg)
