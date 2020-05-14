@@ -17,6 +17,8 @@ For every option when selected, the background of that string or option will tur
 
 ![wk7_GameOver](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/wk7_overmenu.jpeg)
 
+**The points in the following are just for testing**
+
 ![wk7_Win](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/wk7_overmenuWin.jpeg)
 
 In this block of code shown in the following, it reads the key every time the player presses the keys (Up, Down, Left, Right, Enter) to choose options and to get the expected output they wish to see.
