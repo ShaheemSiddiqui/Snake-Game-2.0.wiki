@@ -1,7 +1,7 @@
 # Week 7 Improved Coding and Extended or Extra Features
 ## 1. Main Menu (Start, during and end of the game), each options result and other features contain within the method(s)
 
-In the following codes shown in the figure below, the following method was MainMenu method with different statements for each different option made. But before adding on to the features and appearance of the options. Certain statements were needed to put on top as it was for the back menu when the game ends. The following code shows that if the points the player and the points expected are ‘0’, both the variables will be turned to null and this is for both the start main menu and pause main menu, as they both of these menus are not needed for statements such as knowing the score of the player when the player has not played or finish the game yet. But if both the player points and points expected were ‘0’ and (‘&&’) the the other variable is true, the statement of the result of the player will show the player gets ‘0 points’ with a ‘GAME OVER!’ on top. Without this block of code, the player will not know whether they won or lost the game other than the points they got.
+In the following codes shown in the figure below, the following method was MainMenu method with different statements for each different option made. But before adding on to the features and appearance of the options. Certain statements are needed to put on top as it is for the back menu when the game ends. The following code shows that if the points the player and the points expected are ‘0’, both the variables will be turned to null and this is for both the start main menu and pause main menu, as they both of these menus are not needed for statements such as knowing the score of the player when the player has not played or finish the game yet. But if both the player points and points expected were ‘0’ and (‘&&’) the the other variable is true, the statement of the result of the player will show the player gets ‘0 points’ with a ‘GAME OVER!’ on top. Without this block of code, the player will not know whether they won or lost the game other than the points they got.
 
 ![wk7_mainmenu1](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_mainmenu1.jpeg)
 
@@ -23,7 +23,7 @@ In this block of code shown in the following, it reads the key every time the pl
 
 ![wk7_mainmenu3](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_mainmenu3.jpeg)
 
-The following code shows that each option leads to a different program depending what the player wish to choose. First option will either lead to start game, continue the game or back to menu, second option will be the scoreboard where score were displayed to the players, third option to mute music and the last option to exit the game.
+The following code shows that each option leads to a different program depending what the player wish to choose. First option will either lead to start game, continue the game or back to menu, second option will be the scoreboard where score are displayed to the players, third option to mute music and the last option to exit the game.
 
 ![wk7_mainmenu4](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_mainmenu4.jpeg)
 
@@ -31,7 +31,7 @@ The following code shows that each option leads to a different program depending
 
 ![wk7_scoreboard_option](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/wk7_scoreboard.jpeg)
 
-This list of string each are for each menu to print the list of option depending on when the MainMenu method is called somewhere in the Main program. **Output can be shown in the first figure**
+This list of each string are for each menu to print the list of different options depending on when the MainMenu method is called somewhere in the Main program. **Output can be shown in the output menu**
 
 ![wk7_titleAndVars](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_main1.jpeg)
 
@@ -49,12 +49,13 @@ The method within the InputCheck method will pause and return the game whenever 
 
 ## Music code
 This part of the code enables the player to mute or play whenever the player wants before, during or after the game.
+**Output can be shown in the Output Menu**
 
 ![wk7_music](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_music.jpeg)
 
-![wk7_scoreboard](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/wk7_scoreboard.jpeg)
-
 ## 2. Name Validation
+
+The following block of codes shown in this figure will check the input the player enter, the name or username should be in between 3 to 12 characters of alphabets or else, the players are unable to play the game or input the name.
 
 ![wk7_validationName](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/wk7_validation.jpeg)
 
