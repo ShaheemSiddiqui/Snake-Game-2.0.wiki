@@ -1,5 +1,6 @@
 # Final Sprint For Week 9
 
+
 **1. Limit to only Top 5 Score Players**
 
 The scoreboard displayed in the Snake Game will save and record unlimited amount of players, but will only display the top five players who has the 1st highest score points to the 5th highest score points in the game.
