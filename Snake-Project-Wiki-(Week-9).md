@@ -3,8 +3,8 @@
 
 **1. Limit to only Top 5 Score Players**
 
-The scoreboard displayed in the Snake Game will save and record unlimited amount of players, but will only display the top five players who has the 1st highest score points to the 5th highest score points in the game.
-
+The scoreboard displayed in the Snake Game will save and record unlimited amount of players, but will only display the top five players who has the 1st highest score points to the 5th highest score points in the game. To make this possible a nested for loop was used that would sort the player name and score in the descending order that are extracted from the text file and saved in the “NewLine” array. This code is added at the end of the “WriteFile()” method. Once the “NewLine” array is sorted it is saved back into the text file as can be seen in the screenshot in the following images. Then the for loop in the “DisplayScoreBoard()” method is restricted to display only the first 5 players found in the text file as can be seen in the following images:
+ 
 **Code:**
 
 ![Wk9_CodeTop_5_Players](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Wk9_ScoreTop5.jpeg)
