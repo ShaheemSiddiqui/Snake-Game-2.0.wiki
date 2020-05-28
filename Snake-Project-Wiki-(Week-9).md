@@ -7,7 +7,9 @@ The scoreboard displayed in the Snake Game will save and record unlimited amount
  
 **Code:**
 
-![Wk9_CodeTop_5_Players](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Wk9_ScoreTop5.jpeg)
+![Sorting-Scoreboard](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Sorting-Scoreboard.jpg)
+
+![Display-Scoreboard-after-sorting](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Display-Scoreboard-after-sorting.jpg)
 
 **Output:**
 
