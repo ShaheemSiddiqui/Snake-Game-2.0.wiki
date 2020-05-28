@@ -16,6 +16,8 @@ The scoreboard displayed in the Snake Game will save and record unlimited amount
 
 The snake body appearance had been changed for a better and presentable than just a simple special character like '>' or '*'.
 
+**Code:**
+
 ![Wk9_BodySnake](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Wk9_drawBody.jpeg)
 
 ![Wk9_SnakeHeads](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Wk9_Heads.jpeg)
@@ -36,5 +38,7 @@ https://www.youtube.com/watch?v=j64TjjClJQQ&feature=youtu.be
 **4. Changed codes**
 
 The bug or error is shown that the food will mix with the other food points or the snake will immediately hit the new obstacles whenever the food is eaten by the snake. Therefore, the code is improved so that the player will have the chance to not bump into the obstacle out of the blue.
+
+**Code:**
 
 ![Wk9_FoodandObs](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Wk9_foodnObs.jpeg)
