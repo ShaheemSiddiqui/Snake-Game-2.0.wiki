@@ -7,13 +7,11 @@ The scoreboard displayed in the Snake Game will save and record unlimited amount
  
 **Code:**
 
-![Sorting-Scoreboard](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Sorting-Scoreboard.jpg)
-
 ![Wk9_CodeTop_5_Players](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Snake-Game-Changes-Screenshots/Wk9_ScoreTop5.jpeg)
 
 **Output:**
 
-![Display-Scoreboard-after-sorting](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/Display-Scoreboard-after-sorting.jpg)
+![Wk9_Top5Players](https://github.com/ShaheemSiddiqui/Snake-Game-2.0/blob/master/Game-Screens/Wk9_Top5.jpeg)
 
 **2. Change Snake Body Appearance**
 
